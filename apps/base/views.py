@@ -9,3 +9,7 @@ def index(request):
 #kuda
 #в каком формате
 
+from django.http import HttpResponse
+
+def home(request):
+    return HttpResponse("Главная страница")
